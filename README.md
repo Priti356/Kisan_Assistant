@@ -346,6 +346,4 @@ VITE_API_BASE_URL=http://localhost:8000/api/v1
 
 ---
 
-## 🛡️ License
 
-This project is built under the MIT License for the empowerment of Indian farmers and rural agricultural communities.
